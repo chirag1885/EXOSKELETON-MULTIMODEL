@@ -1,0 +1,11 @@
+# Ignore dataset files
+*.mat
+
+# Ignore large files / data folders
+data/
+dataset/
+datasets/
+EXOSKELETON/*.mat
+
+# Ignore system files
+.DS_Store
